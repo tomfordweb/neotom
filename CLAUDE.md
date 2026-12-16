@@ -52,6 +52,8 @@ The `bin/dependencies.sh` script installs `prettierd` for formatting.
 
 Language servers are configured directly via lspconfig in `lsp.lua` and expected on PATH (nix provides them; on non-nix machines install via `:Mason` or the system package manager): `ts_ls`, `angularls`, `intelephense`, `pyright`, `pylsp`, `lua_ls`, `bashls`, `jsonls`, `docker_language_server`, `docker_compose_language_service`, `graphql`, `eslint`, `oxlint`, `emmet_ls`, `ansiblels`, `marksman`, `hyprls`, `gitlab_ci_ls`, `nixd`.
 
+`rust_analyzer` is enabled too but is the one exception: nix does not put it on nvim's PATH. It has to match the project's compiler, so each Rust project supplies it from its own dev shell (the `rust-analyzer` component in `rust-toolchain.toml`), and nvim must be started from inside that project.
+
 Formatters via conform.nvim: `prettierd` (JS/TS/HTML/CSS/JSON/YAML/Markdown/GraphQL), `shfmt` (shell), `black` (Python).
 
 ## Key Keymaps
