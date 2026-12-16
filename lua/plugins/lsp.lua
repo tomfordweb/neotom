@@ -176,6 +176,11 @@ return {
       "jsonls",
       "ts_ls",
       "nixd",
+      -- Not shipped by neovim.nix on purpose: rust-analyzer has to match
+      -- the project's compiler, so it comes from the project's dev shell
+      -- (rust-toolchain.toml components). Start nvim from inside the
+      -- project so it inherits that PATH.
+      "rust_analyzer",
     }
 
     vim.lsp.config("pylsp", {
