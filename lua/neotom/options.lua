@@ -63,6 +63,7 @@ opt.wildmode =
 'longest:full,full' -- complete longest common match, allow tabbing results to fully complete them.
 opt.spell = true    -- spellcheccck
 opt.confirm = true  -- ask for confirmation instead of erroring.
+opt.exrc = true     -- load a project's .nvim.lua from the starting directory (asks to trust it first)
 
 -- No remote plugins use the language providers, so skip probing for them
 -- (also silences the vim.provider warnings in :checkhealth).

@@ -20,6 +20,7 @@ return {
             htmlangular = { "prettierd" },
             graphql = { "prettierd" },
             python = { "black" },
+            toml = { "taplo" },
             php = { "php_cs_fixer" },
             phtml = { "php_cs_fixer" },
           },
